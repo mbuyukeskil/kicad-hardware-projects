@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "OTO_SERA_POWER_MANEGEMENT_BOARD")(type "KiCad")(uri "${KIPRJMOD}/OTO_SERA_POWER_MANEGEMENT_BOARD.pretty")(options "")(descr ""))
+)
